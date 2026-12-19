@@ -1,1 +1,1 @@
-{"version":"1.5.2","languages":{"fi":{"hash":"fi_a8a863a471","wasm":"fi","page_count":199},"sv":{"hash":"sv_a0b7853882","wasm":"sv","page_count":199},"en":{"hash":"en_2ea104ed09","wasm":"en","page_count":200}},"include_characters":["_","‿","⁀","⁔","︳","︴","﹍","﹎","﹏","＿"]}
+{"version":"1.5.2","languages":{"en":{"hash":"en_2ea104ed09","wasm":"en","page_count":200},"fi":{"hash":"fi_a8a863a471","wasm":"fi","page_count":199},"sv":{"hash":"sv_a0b7853882","wasm":"sv","page_count":199}},"include_characters":["_","‿","⁀","⁔","︳","︴","﹍","﹎","﹏","＿"]}
