@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "c2dbbfb2-9dff-4d2e-95c9-3ada7707f248",
+  "slug": "download-install-wintak-qfu2aB0W9u",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Download & install WinTAK",
+  "breadcrumb": [
+    "Platforms",
+    "WinTAK",
+    "START & CONNECT",
+    "Download & install WinTAK"
+  ],
+  "createdAt": "2026-06-14T14:29:35.209Z",
+  "updatedAt": "2026-06-18T20:22:54.547Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-wintak-qfu2aB0W9u",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-wintak-Xx7Wycg9gb",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-wintak-hTsXUKMaCS"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>WinTAK uses the same client package as ATAK and TAKX. You download the package from the <strong>TAK</strong> page of Deploy App. WinTAK itself is not on that page: get it from the location you have been told to use.</p>\n<p>You can use TAKX instead, with the same client package. Follow <a href=\"/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc\">Download &#x26; install TAKX on Windows</a>.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open Deploy App's TAK page",
+          "layout": "text",
+          "html": "<p>Open Deploy App on your computer and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAKX / WinTAK (Windows)</strong>.</p>",
+          "images": []
+        },
+        {
+          "title": "Download WinTAK",
+          "layout": "text",
+          "html": "<p>Download WinTAK from the <strong>Defence Forces' designated location</strong>. The link is in the WinTAK instructions of Deploy App: on the <strong>TAK</strong> page, under <strong>Prefer WinTAK?</strong>, click <strong>Open WinTAK instructions</strong>.</p>\n<p>Important: only download Windows applications from the instructed location.</p>",
+          "images": []
+        },
+        {
+          "title": "Download your Client Package",
+          "layout": "text",
+          "html": "<p>Under <strong>Download your client package:</strong>, click the button whose name ends in <strong>_atak.zip</strong> and save the file. You import it into WinTAK after the installation. It contains your own certificate, so do not share it.</p>",
+          "images": []
+        },
+        {
+          "title": "Extract the package and find the installer",
+          "layout": "image-bottom",
+          "html": "<p>Find the downloaded WinTAK <code>.zip</code>, extract it, and locate the <code>.msi</code> installer inside the zip's <strong>Products</strong> folder. Double-click the <code>.msi</code> to open the installer.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/a837f7266418b504.webp",
+              "width": 356,
+              "height": 32
+            }
+          ]
+        },
+        {
+          "title": "Run the Setup Wizard",
+          "layout": "image-bottom",
+          "html": "<p>Install WinTAK with the Setup Wizard. Press <strong>Next</strong>, then choose the installation folder.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/dd306d17588aaf12.webp",
+              "width": 428,
+              "height": 340
+            }
+          ]
+        },
+        {
+          "title": "Choose the install folder",
+          "layout": "image-bottom",
+          "html": "<p>Optionally change the folder with <strong>Browse</strong>, then press <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/2b1f95692aab5d36.webp",
+              "width": 428,
+              "height": 340
+            }
+          ]
+        },
+        {
+          "title": "Select components — include Data Sync",
+          "layout": "image-bottom",
+          "html": "<p>Select the components to install. Select <strong>at least</strong>:</p>\n<ul>\n<li><strong>Data Sync</strong></li>\n</ul>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c87276ce4ad45cd0.webp",
+              "width": 428,
+              "height": 340
+            }
+          ]
+        },
+        {
+          "title": "Install",
+          "layout": "image-bottom",
+          "html": "<p>Press <strong>Next</strong>. When the Wizard is ready, press <strong>Install</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/b825f25aa95d2406.webp",
+              "width": 428,
+              "height": 340
+            }
+          ]
+        },
+        {
+          "title": "Finish",
+          "layout": "image-bottom",
+          "html": "<p>Press <strong>Next</strong> to finish. WinTAK is now installed — next, open it and import your Client Package.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/88a7bedf95dacbcc.webp",
+              "width": 428,
+              "height": 338
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
